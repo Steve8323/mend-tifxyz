@@ -1,0 +1,28 @@
+{
+  "reused_vertices": 79,
+  "affected_holes": 9,
+  "intersecting_boxes": 25,
+  "stress_excluding_all_intersecting_boxes": {
+    "holes": 107,
+    "vertices": 3044,
+    "third_better_holes": 76,
+    "equal_hole_pct": 3.4498923565606687,
+    "equal_vertex_pct": 7.269055933433799,
+    "third": {
+      "mean": 0.09492062148911594,
+      "p95": 0.22656870114036384
+    },
+    "adaptive": {
+      "mean": 0.10236132333666083,
+      "p95": 0.27123302673645266
+    },
+    "plate": {
+      "mean": 0.12154801559589395,
+      "p95": 0.3947370745032232
+    },
+    "ceres": {
+      "mean": 0.15532308082508864,
+      "p95": 0.5378945814718495
+    }
+  }
+}

@@ -1,0 +1,346 @@
+{
+  "meshes": 90,
+  "arms": [
+    "plate",
+    "adaptive",
+    "third"
+  ],
+  "units": "error divided by typical known edge length unless labeled um",
+  "note": "Same 266 outline placements at two pitches. 90 atlas segments from ten acquisition IDs. No natural gap or text accuracy ground truth. Aggregate only.",
+  "native": {
+    "all": {
+      "holes": 266,
+      "meshes": 90,
+      "vertices": 3336,
+      "plate": {
+        "mean": 0.07303568718898902,
+        "mean_um": 1.3159581364219208,
+        "p95": 0.202548814036329,
+        "max": 0.8899380267998115,
+        "over_quarter": 104,
+        "accepted_holes": 244,
+        "accepted_vertices": 3025,
+        "equal_hole": 0.06781899681166588,
+        "accepted_mean": 0.06229061693061146,
+        "accepted_p95": 0.1641497835265013,
+        "accepted_over_quarter": 31
+      },
+      "adaptive": {
+        "mean": 0.06892386184542737,
+        "mean_um": 1.2405575062947065,
+        "p95": 0.19761497617031842,
+        "max": 0.8914960044584959,
+        "over_quarter": 90,
+        "accepted_holes": 243,
+        "accepted_vertices": 3017,
+        "equal_hole": 0.06248583554492706,
+        "accepted_mean": 0.058777231770536925,
+        "accepted_p95": 0.1607977315990117,
+        "accepted_over_quarter": 26
+      },
+      "third": {
+        "mean": 0.0807885687626607,
+        "mean_um": 1.4531694577669045,
+        "p95": 0.23076264963019427,
+        "max": 1.159363383971736,
+        "over_quarter": 123,
+        "accepted_holes": 240,
+        "accepted_vertices": 2988,
+        "equal_hole": 0.07172020560126634,
+        "accepted_mean": 0.06905624336251047,
+        "accepted_p95": 0.19636926815832503,
+        "accepted_over_quarter": 46
+      },
+      "median_step_um": 17.438986254541753,
+      "third_wins_vs_adaptive": 75,
+      "third_pct_vs_plate": -10.615196313016305,
+      "third_pct_vs_adaptive": -17.214222476160444
+    },
+    "all_accept": {
+      "holes": 240,
+      "meshes": 90,
+      "vertices": 2988,
+      "plate": {
+        "mean": 0.06177359576593994,
+        "mean_um": 1.1045343137767902,
+        "p95": 0.1628432231075901,
+        "max": 0.45986306770732577,
+        "over_quarter": 29,
+        "accepted_holes": 240,
+        "accepted_vertices": 2988,
+        "equal_hole": 0.05712448049125241,
+        "accepted_mean": 0.06177359576593994,
+        "accepted_p95": 0.1628432231075901,
+        "accepted_over_quarter": 29
+      },
+      "adaptive": {
+        "mean": 0.058075452077909304,
+        "mean_um": 1.038210832204258,
+        "p95": 0.15708476663493715,
+        "max": 0.43445905226091447,
+        "over_quarter": 24,
+        "accepted_holes": 240,
+        "accepted_vertices": 2988,
+        "equal_hole": 0.052594971982370224,
+        "accepted_mean": 0.058075452077909304,
+        "accepted_p95": 0.15708476663493715,
+        "accepted_over_quarter": 24
+      },
+      "third": {
+        "mean": 0.06905624336251047,
+        "mean_um": 1.2336391016861474,
+        "p95": 0.19636926815832503,
+        "max": 0.4695923696787461,
+        "over_quarter": 46,
+        "accepted_holes": 240,
+        "accepted_vertices": 2988,
+        "equal_hole": 0.059678874618980644,
+        "accepted_mean": 0.06905624336251047,
+        "accepted_p95": 0.19636926815832503,
+        "accepted_over_quarter": 46
+      },
+      "median_step_um": 17.41031680149607,
+      "third_wins_vs_adaptive": 68,
+      "third_pct_vs_plate": -11.789256406838412,
+      "third_pct_vs_adaptive": -18.90780164719206
+    },
+    "both_accept": {
+      "holes": 240,
+      "meshes": 90,
+      "vertices": 2988,
+      "plate": {
+        "mean": 0.06177359576593994,
+        "mean_um": 1.1045343137767902,
+        "p95": 0.1628432231075901,
+        "max": 0.45986306770732577,
+        "over_quarter": 29,
+        "accepted_holes": 240,
+        "accepted_vertices": 2988,
+        "equal_hole": 0.05712448049125241,
+        "accepted_mean": 0.06177359576593994,
+        "accepted_p95": 0.1628432231075901,
+        "accepted_over_quarter": 29
+      },
+      "adaptive": {
+        "mean": 0.058075452077909304,
+        "mean_um": 1.038210832204258,
+        "p95": 0.15708476663493715,
+        "max": 0.43445905226091447,
+        "over_quarter": 24,
+        "accepted_holes": 240,
+        "accepted_vertices": 2988,
+        "equal_hole": 0.052594971982370224,
+        "accepted_mean": 0.058075452077909304,
+        "accepted_p95": 0.15708476663493715,
+        "accepted_over_quarter": 24
+      },
+      "third": {
+        "mean": 0.06905624336251047,
+        "mean_um": 1.2336391016861474,
+        "p95": 0.19636926815832503,
+        "max": 0.4695923696787461,
+        "over_quarter": 46,
+        "accepted_holes": 240,
+        "accepted_vertices": 2988,
+        "equal_hole": 0.059678874618980644,
+        "accepted_mean": 0.06905624336251047,
+        "accepted_p95": 0.19636926815832503,
+        "accepted_over_quarter": 46
+      },
+      "median_step_um": 17.41031680149607,
+      "third_wins_vs_adaptive": 68,
+      "third_pct_vs_plate": -11.789256406838412,
+      "third_pct_vs_adaptive": -18.90780164719206
+    },
+    "acquisition_ids": 10,
+    "macro_mean": {
+      "plate": 0.07119766867728079,
+      "adaptive": 0.06656224696556666,
+      "third": 0.07754394672440665
+    },
+    "adaptive_vs_plate": {
+      "wins_by_volume": 10,
+      "reduction_pct": 5.629885199713103,
+      "leave_one_volume_out_reduction_range_pct": [
+        4.532670175459885,
+        6.16811533915863
+      ]
+    },
+    "third_vs_adaptive": {
+      "wins_by_volume": 0,
+      "reduction_pct": -17.214222476160444,
+      "leave_one_volume_out_reduction_range_pct": [
+        -18.294743554753666,
+        -15.318683777430708
+      ]
+    }
+  },
+  "matched": {
+    "all": {
+      "holes": 266,
+      "meshes": 90,
+      "vertices": 3336,
+      "plate": {
+        "mean": 0.07923332596777524,
+        "mean_um": 13.496658911695796,
+        "p95": 0.21013863419943235,
+        "max": 0.5330781597584062,
+        "over_quarter": 96,
+        "accepted_holes": 255,
+        "accepted_vertices": 3127,
+        "equal_hole": 0.06855381563157531,
+        "accepted_mean": 0.07785761642616289,
+        "accepted_p95": 0.20584977957583758,
+        "accepted_over_quarter": 83
+      },
+      "adaptive": {
+        "mean": 0.07747180843263335,
+        "mean_um": 13.195404535843638,
+        "p95": 0.207743926903788,
+        "max": 0.5431526859481911,
+        "over_quarter": 97,
+        "accepted_holes": 254,
+        "accepted_vertices": 3112,
+        "equal_hole": 0.0667103948501292,
+        "accepted_mean": 0.07606205696802046,
+        "accepted_p95": 0.20302008488510484,
+        "accepted_over_quarter": 86
+      },
+      "third": {
+        "mean": 0.08098938117940796,
+        "mean_um": 13.79886776770085,
+        "p95": 0.2267911155684022,
+        "max": 0.6659756218549746,
+        "over_quarter": 128,
+        "accepted_holes": 252,
+        "accepted_vertices": 3105,
+        "equal_hole": 0.06681541875904785,
+        "accepted_mean": 0.07755981898865559,
+        "accepted_p95": 0.21567287242115055,
+        "accepted_over_quarter": 96
+      },
+      "median_step_um": 171.59993638204824,
+      "third_wins_vs_adaptive": 138,
+      "third_pct_vs_plate": -2.216308845026793,
+      "third_pct_vs_adaptive": -4.5404551900106505
+    },
+    "all_accept": {
+      "holes": 251,
+      "meshes": 89,
+      "vertices": 3090,
+      "plate": {
+        "mean": 0.07729678697142184,
+        "mean_um": 13.1597001386618,
+        "p95": 0.20542762066832324,
+        "max": 0.5330781597584062,
+        "over_quarter": 82,
+        "accepted_holes": 251,
+        "accepted_vertices": 3090,
+        "equal_hole": 0.06686645882678702,
+        "accepted_mean": 0.07729678697142184,
+        "accepted_p95": 0.20542762066832324,
+        "accepted_over_quarter": 82
+      },
+      "adaptive": {
+        "mean": 0.07590844684654853,
+        "mean_um": 12.921946148955984,
+        "p95": 0.20302337317070182,
+        "max": 0.5431526859481911,
+        "over_quarter": 86,
+        "accepted_holes": 251,
+        "accepted_vertices": 3090,
+        "equal_hole": 0.0653586101644489,
+        "accepted_mean": 0.07590844684654853,
+        "accepted_p95": 0.20302337317070182,
+        "accepted_over_quarter": 86
+      },
+      "third": {
+        "mean": 0.07712065906598814,
+        "mean_um": 13.127667906946588,
+        "p95": 0.2133987677494518,
+        "max": 0.46193051980194955,
+        "over_quarter": 94,
+        "accepted_holes": 251,
+        "accepted_vertices": 3090,
+        "equal_hole": 0.06534173762487287,
+        "accepted_mean": 0.07712065906598814,
+        "accepted_p95": 0.2133987677494518,
+        "accepted_over_quarter": 94
+      },
+      "median_step_um": 171.5998276867835,
+      "third_wins_vs_adaptive": 131,
+      "third_pct_vs_plate": 0.22785928411075407,
+      "third_pct_vs_adaptive": -1.596939826591548
+    },
+    "both_accept": {
+      "holes": 251,
+      "meshes": 89,
+      "vertices": 3090,
+      "plate": {
+        "mean": 0.07729678697142184,
+        "mean_um": 13.1597001386618,
+        "p95": 0.20542762066832324,
+        "max": 0.5330781597584062,
+        "over_quarter": 82,
+        "accepted_holes": 251,
+        "accepted_vertices": 3090,
+        "equal_hole": 0.06686645882678702,
+        "accepted_mean": 0.07729678697142184,
+        "accepted_p95": 0.20542762066832324,
+        "accepted_over_quarter": 82
+      },
+      "adaptive": {
+        "mean": 0.07590844684654853,
+        "mean_um": 12.921946148955984,
+        "p95": 0.20302337317070182,
+        "max": 0.5431526859481911,
+        "over_quarter": 86,
+        "accepted_holes": 251,
+        "accepted_vertices": 3090,
+        "equal_hole": 0.0653586101644489,
+        "accepted_mean": 0.07590844684654853,
+        "accepted_p95": 0.20302337317070182,
+        "accepted_over_quarter": 86
+      },
+      "third": {
+        "mean": 0.07712065906598814,
+        "mean_um": 13.127667906946588,
+        "p95": 0.2133987677494518,
+        "max": 0.46193051980194955,
+        "over_quarter": 94,
+        "accepted_holes": 251,
+        "accepted_vertices": 3090,
+        "equal_hole": 0.06534173762487287,
+        "accepted_mean": 0.07712065906598814,
+        "accepted_p95": 0.2133987677494518,
+        "accepted_over_quarter": 94
+      },
+      "median_step_um": 171.5998276867835,
+      "third_wins_vs_adaptive": 131,
+      "third_pct_vs_plate": 0.22785928411075407,
+      "third_pct_vs_adaptive": -1.596939826591548
+    },
+    "acquisition_ids": 10,
+    "macro_mean": {
+      "plate": 0.07605556466944513,
+      "adaptive": 0.07433149298912807,
+      "third": 0.07767915808430317
+    },
+    "adaptive_vs_plate": {
+      "wins_by_volume": 7,
+      "reduction_pct": 2.2232028172821106,
+      "leave_one_volume_out_reduction_range_pct": [
+        1.4859162278656135,
+        2.577962472735873
+      ]
+    },
+    "third_vs_adaptive": {
+      "wins_by_volume": 3,
+      "reduction_pct": -4.5404551900106505,
+      "leave_one_volume_out_reduction_range_pct": [
+        -6.01545999203259,
+        -2.2010421479459197
+      ]
+    }
+  }
+}

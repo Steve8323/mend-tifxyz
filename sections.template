@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mend · PHerc. 1447</title>
+<style>
+*{box-sizing:border-box} body{background:#12191d;color:#e9edea;font:16px/1.5 system-ui,sans-serif;margin:auto;max-width:1400px;padding:2vw}h1{font-weight:500;letter-spacing:-.03em;margin:5px 0}p{max-width:82ch;color:#c9d3d1;margin:.5em 0 1em}nav{background:#1c272c;padding:12px;position:sticky;top:0;z-index:2;display:flex;gap:10px;flex-wrap:wrap;border-bottom:1px solid #37464b}label{cursor:pointer;padding:2px 11px;color:var(--accent);font-weight:500}input{accent-color:var(--accent);margin-right:.5em}section{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}h2{grid-column:1/-1;font-size:1em;font-weight:500;margin:1.1em 0 0}figure{margin:0;background:#0a1013;text-align:center;border:1px solid #25323a}svg{display:block;width:100%;height:255px;max-height:50vh}figcaption{font-size:.91em;color:#ccd7da;padding:8px 0 12px}a{color:#9ee5e0}small{font-size:.83em}footer{border-top:1px solid #38474c;padding-top:1em;margin-top:2em;color:#a6b4bc}.hide0 .m0,.hide1 .m1,.hide2 .m2{display:none}button{background:#334349;color:white;border:0;border-radius:4px;padding:6px 12px;cursor:pointer} @media(max-width:640px){section{grid-template-columns:1fr}nav{gap:2px}label{padding:1px 3px;font-size:14px}svg{height:235px}}
+</style>
+<h1>Three gaps on PHerc. 1447</h1>
+<p>Each row follows one real gap through three axial CT sections. Toggle the traces to inspect the papyrus underneath. A continuous line can still follow the wrong sheet. None of these repairs has a verified physical target.</p>
+<nav><label style="--accent:#ffaf52"><input type="checkbox">VC3D objective · SciPy</label><label style="--accent:#e9a6ff"><input type="checkbox" checked>Adaptive Mend</label><label style="--accent:#4be8d1"><input type="checkbox">Third order · experimental</label><button id="clear">Hide traces</button></nav>
+<main></main>
+<footer><small>Scan 20250521151220 · 8.64 μm per voxel · white bars span 0.5 mm. Each image uses a local intensity window from the 1st to 99th percentile. Traces include the surrounding known mesh. These are intersections of proposed surfaces with the scan plane. The comparison independently implements the VC3D objective. No text is inferred.<br>Derived from <a href="https://scrollprize.org/data#how-to-cite">Vesuvius Challenge open data</a> · <a href="https://creativecommons.org/licenses/by-nc/4.0/">CC BY-NC 4.0</a>. Private review copy.</small></footer>
+<script>
+const data=__DATA__;
+const options=[...document.querySelectorAll('input')];
+function show(){options.forEach((x,i)=>document.body.classList.toggle('hide'+i,!x.checked))}
+options.forEach(x=>x.onchange=show);
+document.getElementById('clear').onclick=()=>{options.forEach(x=>x.checked=false);show()};
+for(const field of data){
+ const el=document.createElement('section');
+ el.innerHTML='<h2>Segment '+field.seg+' &nbsp; · &nbsp; gap '+field.hole+' &nbsp; · &nbsp; '+field.n+' proposed vertices</h2>';
+ for(const cell of field.sections){
+  const paths=cell.lines.map((line,i)=>'<polyline class="m'+i+'" fill="none" vector-effect="non-scaling-stroke" stroke="'+['#ffaf52','#e9a6ff','#4be8d1'][i]+'" stroke-width="'+[3.2,2.3,1.5][i]+'" points="'+line.map(z=>z.join(',')).join(' ')+'"/>').join('');
+  const f=document.createElement('figure');
+  f.innerHTML='<svg role="img" aria-label="Cross section at scanner Z '+cell.z+'" viewBox="0 0 '+cell.w+' '+cell.h+'"><image width="'+cell.w+'" height="'+cell.h+'" href="data:image/png;base64,'+cell.image+'"/>'+paths+'<path stroke="white" stroke-width="3" vector-effect="non-scaling-stroke" d="M8 '+(cell.h-9)+'h'+(500/8.64)+'"/></svg><figcaption>z = '+cell.z+'</figcaption>';
+  el.append(f);
+ }
+ document.querySelector('main').append(el);
+}
+show()
+</script></html>
